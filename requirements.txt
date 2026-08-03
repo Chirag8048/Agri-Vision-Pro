@@ -1,0 +1,6 @@
+streamlit1.35.0
+tensorflow2.15.0
+numpy
+pandas
+Pillow
+opencv-python-headless
